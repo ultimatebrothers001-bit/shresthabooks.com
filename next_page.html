@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrestha Books And Stationary - More</title>
+    <style>
+        :root {
+            --bg: #07101d;
+            --bg-2: #11233c;
+            --text: #f8fbff;
+            --muted: #c7d2e2;
+            --accent: #7dd3fc;
+            --accent-2: #ffd166;
+            --card: rgba(255, 255, 255, 0.08);
+            --border: rgba(255, 255, 255, 0.14);
+            --shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+        }
+
+        * { box-sizing: border-box; }
+
+        html, body {
+            margin: 0;
+            min-height: 100%;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top right, rgba(255, 209, 102, 0.16), transparent 25%),
+                radial-gradient(circle at bottom left, rgba(125, 211, 252, 0.2), transparent 28%),
+                linear-gradient(135deg, var(--bg), var(--bg-2));
+        }
+
+        .wrap {
+            position: relative;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 32px 20px 48px;
+        }
+
+        .panel {
+            padding: 28px;
+            border-radius: 28px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(14px);
+            box-shadow: var(--shadow);
+            animation: rise 0.9s ease both;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: transform 0.25s ease, color 0.25s ease;
+            display: inline-block;
+        }
+
+        a:hover {
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.06);
+            margin-bottom: 18px;
+            color: var(--accent-2);
+        }
+
+        .top-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 4vw, 3.6rem);
+            line-height: 1;
+        }
+
+        h1 span {
+            color: var(--accent-2);
+        }
+
+        p {
+            color: var(--muted);
+            line-height: 1.8;
+            font-size: 1.03rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .card {
+            padding: 20px;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            color: #fff;
+        }
+
+        .card p {
+            margin: 0;
+        }
+
+        .bottom {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .contact-box {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .contact-box strong {
+            color: var(--accent-2);
+        }
+
+        .button {
+            padding: 12px 18px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text);
+        }
+
+        .button.primary {
+            background: linear-gradient(135deg, var(--accent-2), #ff8f6b);
+            color: #111827;
+            font-weight: 700;
+        }
+
+        .button:hover {
+            transform: translateY(-3px) scale(1.02);
+        }
+
+        @keyframes rise {
+            from { opacity: 0; transform: translateY(22px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <section class="panel">
+            <div class="pill">Next Page</div>
+            <div class="top-links">
+                    <a class="button primary" href="/index.html">Back to Home</a>
+                    <a class="button" href="/index.html#contact">Contact Page</a>
+            </div>
+            <h1>More about <span>Shrestha Books And Stationary</span></h1>
+            <p>
+                We try to keep the shop simple, helpful, and affordable. You can find school books,
+                notebooks, pens, pencils, art items, and useful daily stationery in one place.
+            </p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Better quality</h3>
+                    <p>We pick items that last longer, write smoothly, and look neat for school or office use.</p>
+                </div>
+                <div class="card">
+                    <h3>Fair price</h3>
+                    <p>Our pricing stays friendly for students and families without reducing basic quality.</p>
+                </div>
+                <div class="card">
+                    <h3>Easy buying</h3>
+                    <p>Useful items, quick choices, and value packs so customers can buy what they need fast.</p>
+                </div>
+            </div>
+
+            <div class="bottom">
+                <a class="button" href="https://wa.me/9779842849232" target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a>
+            </div>
+
+			<div class="contact-box">
+				<p><strong>WhatsApp:</strong> +977 9842849232</p>
+				<p><strong>Facebook:</strong> facebook.com/rudra.shrestha.7169</p>
+			</div>
+        </section>
+    </main>
+</body>
+</html>
